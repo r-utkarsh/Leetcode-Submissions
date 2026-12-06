@@ -480,6 +480,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0112-path-sum](https://github.com/r-utkarsh/leet/tree/master/0112-path-sum) |
 | [0279-perfect-squares](https://github.com/r-utkarsh/leet/tree/master/0279-perfect-squares) |
 | [1202-smallest-string-with-swaps](https://github.com/r-utkarsh/leet/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/r-utkarsh/leet/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -564,6 +565,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0112-path-sum](https://github.com/r-utkarsh/leet/tree/master/0112-path-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/r-utkarsh/leet/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/r-utkarsh/leet/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/r-utkarsh/leet/tree/master/1254-number-of-closed-islands) |
@@ -584,6 +586,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0112-path-sum](https://github.com/r-utkarsh/leet/tree/master/0112-path-sum) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/r-utkarsh/leet/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/r-utkarsh/leet/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Shortest Path
@@ -652,4 +655,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/r-utkarsh/leet/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Binary Tree
+|  |
+| ------- |
+| [0112-path-sum](https://github.com/r-utkarsh/leet/tree/master/0112-path-sum) |
 <!---LeetCode Topics End-->
